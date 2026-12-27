@@ -42,7 +42,6 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
 # ANT+
 PRODUCT_PACKAGES += \
-    AntHalService-Soong \
     com.dsi.ant@1.0.vendor
 
 # Atrace
@@ -59,7 +58,6 @@ PRODUCT_PACKAGES += \
     android.hardware.audio@7.1-impl \
     android.hardware.audio.effect@7.0-impl \
     android.hardware.audio.service \
-    android.hardware.soundtrigger@2.3-impl
 
 PRODUCT_PACKAGES += \
     audio.primary.default \
@@ -70,7 +68,6 @@ PRODUCT_PACKAGES += \
     audioadsprpcd \
     libvolumelistener \
     libbatterylistener \
-    libhfp_pal
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/audio/audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_policy_configuration.xml \
@@ -145,7 +142,6 @@ PRODUCT_PACKAGES += \
     libcamera2ndk_vendor \
     libdng_sdk.vendor \
     libgui_vendor \
-    libstdc++.vendor \
     libpiex_shim \
     vendor.qti.hardware.camera.device@1.0.vendor \
     vendor.qti.hardware.camera.postproc@1.0.vendor
@@ -388,7 +384,6 @@ PRODUCT_COPY_FILES += \
 
 # OMX
 PRODUCT_PACKAGES += \
-    libmm-omxcore \
     libOmxCore
 
 # Overlays
@@ -505,7 +500,7 @@ PRODUCT_COPY_FILES += \
 
 # Thermal
 PRODUCT_PACKAGES += \
-    android.hardware.thermal@2.0-service.qti-v2 \
+    android.hardware.thermal-service.qti \
     libpsi.vendor
 
 # Trusted User Interface
@@ -524,14 +519,14 @@ PRODUCT_PACKAGES_DEBUG += \
 
 # USB
 PRODUCT_PACKAGES += \
-    android.hardware.usb@1.3-service-qti
+    android.hardware.usb-service.qti
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.usb.accessory.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.accessory.xml \
     frameworks/native/data/etc/android.hardware.usb.host.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.usb.host.xml
 
 # VNDK
-PRODUCT_EXTRA_VNDK_VERSIONS := 30
+#PRODUCT_EXTRA_VNDK_VERSIONS := 30
 
 # Vendor service manager
 PRODUCT_PACKAGES += \
@@ -550,7 +545,7 @@ PRODUCT_COPY_FILES += \
 
 # WiFi
 PRODUCT_PACKAGES += \
-    android.hardware.wifi@1.0-service \
+    android.hardware.wifi-service \
     android.hardware.wifi.hostapd@1.0.vendor \
     hostapd \
     libwpa_client \
@@ -582,3 +577,32 @@ PRODUCT_BOOT_JARS += \
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/xiaomi/spes/spes-vendor.mk)
+
+# Bibliotheques requises par les blobs vendor
+PRODUCT_PACKAGES += \
+    libprotobuf-cpp-full-3.9.1-vendorcompat \
+    libprotobuf-cpp-lite-3.9.1-vendorcompat \
+    libsqlite.vendor \
+    libjsoncpp.vendor \
+    android.hardware.thermal@2.0.vendor \
+    android.frameworks.sensorservice@1.0.vendor \
+    android.hardware.gnss-V2-ndk.vendor \
+    android.hardware.wifi.supplicant-V1-ndk.vendor
+PRODUCT_PACKAGES += \
+    android.hardware.radio-V1-ndk.vendor \
+    android.hardware.wifi.hostapd-V1-ndk.vendor \
+    libcurl.vendor
+
+
+PRODUCT_PACKAGES += \
+    android.hardware.radio.config-V1-ndk.vendor \
+    android.hardware.radio.data-V1-ndk.vendor \
+    android.hardware.radio.messaging-V1-ndk.vendor \
+    android.hardware.radio.modem-V1-ndk.vendor \
+    android.hardware.radio.network-V1-ndk.vendor \
+    android.hardware.radio.sim-V1-ndk.vendor \
+    android.hardware.radio.voice-V1-ndk.vendor
+
+PRODUCT_PACKAGES += android.hardware.keymaster@4.0.vendor android.hardware.keymaster@4.1.vendor
+
+PRODUCT_PACKAGES += android.hardware.soundtrigger@2.3-impl

@@ -228,3 +228,6 @@ mode: 0771
 user: AID_MEDIA
 group: AID_MEDIA
 caps: 0
+
+[AID_VENDOR_SSGTZD]
+value: 2912

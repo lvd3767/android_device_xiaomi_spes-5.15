@@ -27,7 +27,6 @@ allow hal_mtdservice_default system_app:binder transfer;
 allow hal_mtdservice_default ta_data_file:file create_file_perms;
 allow hal_mtdservice_default ta_data_file:dir rw_dir_perms;
 allow hal_mtdservice_default vendor_hal_tui_comm_hwservice:hwservice_manager find;
-allow hal_mtdservice_default vendor_hal_tui_comm_hwservice:binder { call transfer };
 allow hal_mtdservice_default vendor_hal_tui_comm_qti:binder { call transfer };
 allow hal_mtdservice_default sysfs:dir { open read };
 allow hal_mtdservice_default sysfs:file { open read write };

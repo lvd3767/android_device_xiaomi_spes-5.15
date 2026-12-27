@@ -1,0 +1,10 @@
+# Sources modifiees (branche spes-5.15-crdroid17)
+
+- kernel/xiaomi/sm6225-5.15 : https://github.com/lvd3767/android_kernel_xiaomi_sm6225-5.15/tree/spes-5.15-crdroid17 (base muralivijay/android_kernel_xiaomi_sm6225-5.15)
+- kernel/xiaomi/sm6225-devicetrees : https://github.com/lvd3767/android_kernel_xiaomi_sm6225-devicetrees/tree/spes-5.15-crdroid17 (base muralivijay/android_kernel_xiaomi_sm6225-devicetrees)
+- kernel/xiaomi/sm6225-modules : https://github.com/lvd3767/android_kernel_xiaomi_sm6225-modules/tree/spes-5.15-crdroid17 (base muralivijay/android_kernel_xiaomi_sm6225-modules)
+- device/qcom/sepolicy_vndr/sm6225 : https://github.com/lvd3767/device_qcom_sepolicy_vndr/tree/spes-5.15-crdroid17 (base sapphire-sm6225/device_qcom_sepolicy_vndr)
+- hardware/qcom-caf/sm6225/data-ipa-cfg-mgr : https://github.com/lvd3767/vendor_qcom_opensource_data-ipa-cfg-mgr/tree/spes-5.15-crdroid17 (base sapphire-sm6225/vendor_qcom_opensource_data-ipa-cfg-mgr)
+- vendor/qcom/opensource/audio-hal/st-hal-ar-legacy : https://github.com/lvd3767/android_vendor_qcom_opensource_audio-hal_st-hal-ar/tree/spes-5.15-crdroid17 (base LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal-ar)
+- hardware/qcom-caf/sm6225/audio/primary-hal : https://github.com/lvd3767/hardware_qcom_audio/tree/spes-5.15-crdroid17 (base sapphire-sm6225/hardware_qcom_audio)
+- vendor/xiaomi/spes : https://github.com/lvd3767/android_vendor_xiaomi_spes-5.15/tree/spes-5.15-crdroid17 (base muralivijay/android_vendor_xiaomi_spes-5.15)

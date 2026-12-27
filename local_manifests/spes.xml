@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project name="muralivijay/android_device_xiaomi_spes-5.15" path="device/xiaomi/spes" remote="github" revision="lineage-20"/>
+  <project name="muralivijay/android_vendor_xiaomi_spes-5.15" path="vendor/xiaomi/spes" remote="github" revision="lineage-20"/>
+  <project name="muralivijay/android_kernel_xiaomi_sm6225-5.15" path="kernel/xiaomi/sm6225-5.15" remote="github" revision="Main"/>
+  <project name="muralivijay/android_kernel_xiaomi_sm6225-devicetrees" path="kernel/xiaomi/sm6225-devicetrees" remote="github" revision="main"/>
+  <project name="muralivijay/android_kernel_xiaomi_sm6225-modules" path="kernel/xiaomi/sm6225-modules" remote="github" revision="main"/>
+  <project name="LineageOS/android_hardware_xiaomi" path="hardware/xiaomi" remote="github" revision="lineage-24.0"/>
+</manifest>

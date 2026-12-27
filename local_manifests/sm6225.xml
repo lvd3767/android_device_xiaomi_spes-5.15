@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remove-project name="LineageOS/android_hardware_qcom-caf_common" />
+  <project path="hardware/qcom-caf/common" name="sapphire-sm6225/android_hardware_qcom-caf_common" remote="github" revision="lineage-24.0" groups="qcom">
+    <linkfile src="os_pickup_aosp.mk" dest="hardware/qcom/Android.mk" />
+    <linkfile src="os_pickup_sepolicy_vndr.mk" dest="device/qcom/sepolicy_vndr/SEPolicy.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm6225/Android.bp" />
+    <linkfile src="os_pickup.mk" dest="hardware/qcom-caf/sm6225/Android.mk" />
+    <linkfile src="os_pickup_audio-ar.mk" dest="hardware/qcom-caf/sm6225/audio/Android.mk" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/msm8953/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sdm660/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8150/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8250/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8350/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8450/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8450-6.6/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8550/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8650/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8750/Android.bp" />
+    <linkfile src="os_pickup_qssi.bp" dest="hardware/qcom-caf/sm8850/Android.bp" />
+  </project>
+  <project path="hardware/qcom-caf/sm6225/display" name="sapphire-sm6225/hardware_qcom_display" remote="github" revision="lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/media" name="sapphire-sm6225/hardware_qcom_media" remote="github" revision="lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/audio/primary-hal" name="sapphire-sm6225/hardware_qcom_audio" remote="github" revision="lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/audio/agm" name="sapphire-sm6225/vendor_qcom_opensource_agm" remote="github" revision="lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/audio/pal" name="sapphire-sm6225/vendor_qcom_opensource_arpal-lx" remote="github" revision="lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/dataipa" name="sapphire-sm6225/vendor_qcom_opensource_dataipa" remote="github" revision="lineage-24.0-caf-sm6225" />
+  <project path="hardware/qcom-caf/sm6225/data-ipa-cfg-mgr" name="sapphire-sm6225/vendor_qcom_opensource_data-ipa-cfg-mgr" remote="github" revision="lineage-24.0-caf-sm6225" />
+  <project path="device/qcom/sepolicy_vndr/sm6225" name="sapphire-sm6225/device_qcom_sepolicy_vndr" remote="github" revision="lineage-24.0-caf-sm6225" />
+</manifest>
