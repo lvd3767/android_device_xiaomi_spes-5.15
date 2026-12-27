@@ -577,6 +577,7 @@ PRODUCT_BOOT_JARS += \
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/xiaomi/spes/spes-vendor.mk)
+PRODUCT_COPY_FILES += device/xiaomi/spes/bootlog.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/bootlog.rc
 
 # Bibliotheques requises par les blobs vendor
 PRODUCT_PACKAGES += \
@@ -588,11 +589,14 @@ PRODUCT_PACKAGES += \
     android.frameworks.sensorservice@1.0.vendor \
     android.hardware.gnss-V2-ndk.vendor \
     android.hardware.wifi.supplicant-V1-ndk.vendor
+PRODUCT_COPY_FILES += device/xiaomi/spes/bootdiag.sh:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/bootdiag.sh
 PRODUCT_PACKAGES += \
     android.hardware.radio-V1-ndk.vendor \
     android.hardware.wifi.hostapd-V1-ndk.vendor \
     libcurl.vendor
 
+# TEMP : audio muet (firmware ADSP APR, noyau 5.15 AudioReach)
+PRODUCT_VENDOR_PROPERTIES += ro.hardware.audio.primary=default
 
 PRODUCT_PACKAGES += \
     android.hardware.radio.config-V1-ndk.vendor \
@@ -604,5 +608,3 @@ PRODUCT_PACKAGES += \
     android.hardware.radio.voice-V1-ndk.vendor
 
 PRODUCT_PACKAGES += android.hardware.keymaster@4.0.vendor android.hardware.keymaster@4.1.vendor
-
-PRODUCT_PACKAGES += android.hardware.soundtrigger@2.3-impl

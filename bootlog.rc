@@ -1,0 +1,19 @@
+on post-fs
+    mkdir /metadata/bootlog 0770 root log
+    start bootlog
+
+service bootlog /system/bin/logcat -b all -f /metadata/bootlog/logcat.txt -r 1024 -n 2
+    user root
+    group root log
+    seclabel u:r:shell:s0
+    disabled
+
+on post-fs
+    start bootdiag
+
+service bootdiag /system/bin/sh /system_ext/etc/bootdiag.sh
+    user root
+    group root log
+    seclabel u:r:shell:s0
+    oneshot
+    disabled

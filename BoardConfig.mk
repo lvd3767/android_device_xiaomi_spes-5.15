@@ -285,3 +285,5 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 include vendor/xiaomi/spes/BoardConfigVendor.mk
 $(shell mkdir -p $(OUT_DIR)/target/product/$(TARGET_DEVICE)/obj/KERNEL_OBJ/usr)
 BUILD_BROKEN_INCORRECT_PARTITION_IMAGES := true
+BOARD_KERNEL_CMDLINE += printk.devkmsg=on
+BOARD_KERNEL_CMDLINE += printk.devkmsg=on
