@@ -608,3 +608,12 @@ PRODUCT_PACKAGES += \
     android.hardware.radio.voice-V1-ndk.vendor
 
 PRODUCT_PACKAGES += android.hardware.keymaster@4.0.vendor android.hardware.keymaster@4.1.vendor
+
+# Fingerprint (spes)
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.fingerprint-service.xiaomi \
+    libion_spes
+
+PRODUCT_VENDOR_PROPERTIES += \
+    persist.vendor.fingerprint.type=side \
+    persist.vendor.fingerprint.sensor_location=1080|930|150|local:4630946773257169537,1080|930|150|local:4630946616659355009

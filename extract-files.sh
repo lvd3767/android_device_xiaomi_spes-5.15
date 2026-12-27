@@ -55,6 +55,10 @@ fi
 
 function blob_fixup() {
     case "${1}" in
+        vendor/lib64/hw/fingerprint.*.default.so|vendor/lib64/libgf_ca.so|vendor/lib64/libgf_hal.so|vendor/lib64/libgoodixhwfingerprint.so)
+            "${PATCHELF}" --remove-needed "libhidltransport.so" --remove-needed "libhwbinder.so" "${2}"
+            "${PATCHELF}" --replace-needed "libion.so" "libion_spes.so" "${2}"
+            ;;
         vendor/lib64/vendor.qti.hardware.camera.postproc@1.0-service-impl.so)
             "${SIGSCAN}" -p "13 0A 00 94" -P "1F 20 03 D5" -f "${2}"
             ;;
