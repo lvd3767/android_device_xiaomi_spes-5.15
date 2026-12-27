@@ -454,3 +454,6 @@ vendor/etc/sensors/config/sns_wrist_pedo.json
 vendor/etc/sensors/hals.conf
 vendor/etc/sensors/sns_reg_config
 vendor/etc/sensor_diag.cfg
+
+# Wi-Fi
+vendor/bin/cnss-daemon

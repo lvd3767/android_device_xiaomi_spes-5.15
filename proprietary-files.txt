@@ -1344,7 +1344,6 @@ vendor/lib/hw/vulkan.adreno.so
 vendor/lib64/hw/vulkan.adreno.so
 
 # Wi-Fi
-vendor/bin/cnss-daemon
 
 # Wi-Fi Display
 framework/WfdCommon.jar
