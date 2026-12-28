@@ -575,3 +575,7 @@ subsystem mem_buf_vm
 
 # Battery
 /sys/class/qcom-battery         input_suspend                   0660    system  system
+
+# UFS RPMB and LUN4 bsg nodes (5.15)
+/dev/bsg/0:0:0:49476      0600   system     system
+/dev/bsg/0:0:0:4          0600   system     root
