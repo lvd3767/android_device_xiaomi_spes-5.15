@@ -104,7 +104,6 @@ vendor.audio_hal.period_multiplier=3
 vendor.audio_hal.period_size=192
 vendor.voice.path.for.pcm.voip=true
 ro.audio.usb.period_us=20375
-af.resampler.quality=7
 ro.audio.resampler.psd.stopband=132
 ro.audio.resampler.psd.halflength=960
 ro.audio.resampler.psd.cutoff_percent=98

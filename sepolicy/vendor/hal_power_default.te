@@ -13,3 +13,6 @@ allow hal_power_default {
   file
   lnk_file
 } rw_file_perms;
+
+# enforcing (27)
+allow hal_power_default vendor_hal_vnddisplayconfig_service:service_manager find;

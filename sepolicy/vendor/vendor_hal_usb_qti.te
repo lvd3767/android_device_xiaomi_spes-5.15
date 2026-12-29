@@ -1,0 +1,3 @@
+
+# enforcing (27)
+r_dir_file(vendor_hal_usb_qti, vendor_sysfs_graphics)

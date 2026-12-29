@@ -65,3 +65,6 @@
 # Thermal
 /(vendor|system/vendor)/bin/mi_thermald u:object_r:mi_thermald_exec:s0
 /data/vendor/thermal(/.*)? u:object_r:thermal_data_file:s0
+
+# enforcing (27)
+/vendor/bin/init\.fingerprint\.sh u:object_r:vendor_init_fingerprint_exec:s0

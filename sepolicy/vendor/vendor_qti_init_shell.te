@@ -7,3 +7,10 @@ allow vendor_qti_init_shell sysfs_dm:file rw_file_perms;
 allow vendor_qti_init_shell sysfs_dm:dir r_dir_perms;
 allow vendor_qti_init_shell vendor_sysfs_msm_perf:file w_file_perms;
 allow vendor_qti_init_shell vendor_sysfs_qdss_dev:file { setattr write };
+
+# enforcing (27)
+allow vendor_qti_init_shell configfs:file create_file_perms;
+allow vendor_qti_init_shell configfs:lnk_file create_file_perms;
+allow vendor_qti_init_shell sysfs_mem_sleep:file w_file_perms;
+# reglage facultatif du read_ahead
+dontaudit vendor_qti_init_shell sysfs:file w_file_perms;
