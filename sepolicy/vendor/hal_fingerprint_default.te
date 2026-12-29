@@ -58,4 +58,4 @@ get_prop(hal_fingerprint_default, vendor_system_prop)
 get_prop(system_server, vendor_fp_prop)
 
 # enforcing (27)
-get_prop(hal_fingerprint_default, system_prop)
+dontaudit hal_fingerprint_default system_prop:file r_file_perms;
