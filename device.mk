@@ -620,3 +620,12 @@ PRODUCT_VENDOR_PROPERTIES += \
 PRODUCT_PACKAGES += \
     libvendor.goodix.hardware.biometrics.fingerprint@2.1 \
     libbinder.vendor
+
+# enforcing (29)
+PRODUCT_SYSTEM_PROPERTIES += \
+    af.resampler.quality=7 \
+    ro.audio.resampler.psd.stopband=132 \
+    ro.audio.resampler.psd.halflength=960 \
+    ro.audio.resampler.psd.cutoff_percent=98 \
+    ro.audio.resampler.psd.tbwcheat=0 \
+    persist.bluetooth.sbc_hd_higher_bitrate=1

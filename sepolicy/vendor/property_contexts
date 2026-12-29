@@ -65,3 +65,6 @@ vendor.sys.thermal.data.path             u:object_r:vendor_thermal_normal_prop:s
 
 # enforcing (27)
 vendor.sys.fp u:object_r:vendor_fp_prop:s0 exact string
+
+# enforcing (29)
+vendor.vidhance. u:object_r:vendor_camera_sensor_prop:s0
