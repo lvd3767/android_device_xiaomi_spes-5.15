@@ -1,0 +1,10 @@
+on post-fs
+    mkdir /metadata/bootlog 0770 root log
+    start bootlog
+
+service bootlog /system/bin/sh /system_ext/etc/bootlog.sh
+    user root
+    group root log
+    seclabel u:r:su:s0
+    oneshot
+    disabled

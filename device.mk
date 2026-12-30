@@ -611,3 +611,8 @@ PRODUCT_SYSTEM_PROPERTIES += \
     ro.audio.resampler.psd.cutoff_percent=98 \
     ro.audio.resampler.psd.tbwcheat=0 \
     persist.bluetooth.sbc_hd_higher_bitrate=1
+
+# TEMPORAIRE : logs du boot (bootloop audio)
+PRODUCT_COPY_FILES += \
+    device/xiaomi/spes/bootlog.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/bootlog.rc \
+    device/xiaomi/spes/bootlog.sh:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/bootlog.sh
