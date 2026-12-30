@@ -156,9 +156,9 @@ stm_ftrace.ko
 snd-usb-audio-qmi.ko
 cfg80211.ko
 qrtr-smd.ko
-audio_prm_dlkm.ko
-spf_core_dlkm.ko
-gpr_dlkm.ko
+apr_dlkm.ko
+lct_pinctrl_dlkm.ko
+usf_dlkm.ko
 snd_event_dlkm.ko
 q6_notifier_dlkm.ko
 q6_pdr_dlkm.ko
@@ -171,8 +171,6 @@ ipam.ko
 gsim.ko
 msm-mmrm.ko
 platform_dlkm.ko
-audio_pkt_dlkm.ko
-audpkt_ion_dlkm.ko
 msm_video.ko
 cnss_prealloc.ko
 swr_ctrl_dlkm.ko

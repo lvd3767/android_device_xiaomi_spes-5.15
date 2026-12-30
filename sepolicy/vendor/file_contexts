@@ -68,3 +68,7 @@
 
 # enforcing (27)
 /vendor/bin/init\.fingerprint\.sh u:object_r:vendor_init_fingerprint_exec:s0
+
+# Audio APR
+/dev/msm_(aac|alac|amrnb|amrwb|amrwbplus|ape|evrc|g711alaw|g711mlaw|mp3|multi_aac|ogg|qcelp|wma|wmapro)(_in)?    u:object_r:audio_device:s0
+/dev/msm_(audio_cal|rtac|hweffects)                                                                             u:object_r:audio_device:s0
