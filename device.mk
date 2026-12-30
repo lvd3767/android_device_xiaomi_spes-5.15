@@ -53,7 +53,7 @@ $(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_
 $(call soong_config_set,qtiaudio,feature_extended_compress_format,true)
 
 PRODUCT_PACKAGES += \
-    android.hardware.audio@7.1-impl \
+    android.hardware.audio@7.0-impl \
     android.hardware.audio.effect@7.0-impl \
     android.hardware.audio.service \
 
