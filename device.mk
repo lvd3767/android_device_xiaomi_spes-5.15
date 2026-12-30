@@ -616,3 +616,7 @@ PRODUCT_SYSTEM_PROPERTIES += \
 PRODUCT_COPY_FILES += \
     device/xiaomi/spes/bootlog.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/bootlog.rc \
     device/xiaomi/spes/bootlog.sh:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/bootlog.sh
+
+# Needed by the libgps.utils and wfd blobs
+PRODUCT_PACKAGES += \
+    libprocessgroup.vendor
