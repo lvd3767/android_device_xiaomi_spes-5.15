@@ -50,6 +50,7 @@ PRODUCT_PACKAGES += \
 
 # Audio : HAL APR (Elite) 32 bits, blobs de spes 4.19
 $(call soong_config_set_bool,android_hardware_audio,skip_speaker_layout_channel_mask_field,true)
+$(call soong_config_set,qtiaudio,feature_extended_compress_format,true)
 
 PRODUCT_PACKAGES += \
     android.hardware.audio@7.1-impl \
