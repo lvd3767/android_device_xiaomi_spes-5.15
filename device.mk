@@ -620,3 +620,8 @@ PRODUCT_COPY_FILES += \
 # Needed by the libgps.utils and wfd blobs
 PRODUCT_PACKAGES += \
     libprocessgroup.vendor
+
+# Shims pour les blobs (vendor.dpmd, STFlashTool)
+PRODUCT_PACKAGES += \
+    libbase_shim \
+    libhidlbase_shim

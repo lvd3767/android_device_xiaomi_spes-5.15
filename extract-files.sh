@@ -66,6 +66,15 @@ function blob_fixup() {
             llvm-strip --strip-debug  "${2}"
 			"${PATCHELF}" --add-needed "libpiex_shim.so" "${2}"
             ;;
+        vendor/lib64/vendor.libdpmframework.so)
+            "${PATCHELF}" --add-needed "libhidlbase_shim.so" "${2}"
+            ;;
+        vendor/bin/STFlashTool)
+            "${PATCHELF}" --add-needed "libbase_shim.so" "${2}"
+            ;;
+        vendor/etc/seccomp_policy/atfwd@2.0.policy|vendor/etc/seccomp_policy/qms.policy|vendor/etc/seccomp_policy/wfdhdcphalservice.policy)
+            grep -q "^gettid:" "${2}" || echo "gettid: 1" >> "${2}"
+            ;;
     esac
 }
 
