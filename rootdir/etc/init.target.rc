@@ -298,3 +298,8 @@ on property:sys.boot_completed=1
 #add for btmac property
 on property:persist.ro.ril.oem.btmac=*
   setprop ro.ril.oem.btmac ${persist.ro.ril.oem.btmac}
+
+# Boost CPU au toucher (petit cluster, 40 ms)
+on property:sys.boot_completed=1
+    write /proc/sys/walt/input_boost/input_boost_freq "1401600 1401600 1401600 1401600 0 0 0 0"
+    write /proc/sys/walt/input_boost/input_boost_ms 40
