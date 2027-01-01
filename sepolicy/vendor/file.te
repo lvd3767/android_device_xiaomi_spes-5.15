@@ -29,3 +29,6 @@ type proc_last_kmsg, fs_type, proc_type;
 
 # Thermal
 type thermal_data_file, data_file_type, file_type;
+
+# Boost au toucher WALT
+type vendor_proc_input_boost, fs_type, proc_type;
