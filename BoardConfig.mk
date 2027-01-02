@@ -103,7 +103,7 @@ TARGET_KERNEL_CONFIG := \
     gki_defconfig \
     vendor/bengal_GKI.config \
     vendor/spes_GKI.config
-KERNEL_LTO := thin
+KERNEL_LTO := full
 
 # Kernel (modules)
 TARGET_KERNEL_EXT_MODULE_ROOT := kernel/xiaomi/sm6225-modules
